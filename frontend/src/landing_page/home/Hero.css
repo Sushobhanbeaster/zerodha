@@ -1,0 +1,27 @@
+.hero-container {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.hero-image {
+    max-width: 75%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.hero-btn {
+    background-color: #387ed1;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.hero-btn:hover {
+    background-color: #2c6bb5;
+    color: #fff;
+}
